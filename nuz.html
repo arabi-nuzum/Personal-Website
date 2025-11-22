@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Arabi Web Studio — Portfolio</title>
+  <meta name="description" content="Arabi Web Studio — Professional Web Developer. Portfolio, Services, Projects & Contact." />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    /* small tweaks for smoother look */
+    .accent { color: #ec4899; } /* pink-500 */
+    .accent-bg { background: linear-gradient(90deg,#ffedf7,#fff); }
+  </style>
+</head>
+<body class="bg-white text-gray-800 font-sans antialiased">
+
+  <!-- NAV -->
+  <header class="fixed top-0 left-0 w-full bg-white/80 backdrop-blur-sm z-50 border-b">
+    <div class="max-w-6xl mx-auto flex items-center justify-between p-4">
+      <div class="flex items-center gap-3">
+        <!-- put assets/logo.png -->
+        <img src="C:\Users\USER\Downloads\Gold and White Aesthetic Fashion Store Brand Logo.png" alt="Logo" class="w-10 h-10 rounded-full object-cover shadow-sm">
+        <div>
+          <div class="text-pink-600 font-bold">Arabi Web Studio</div>
+          <div class="text-xs text-gray-500 -mt-0.5">Nuzum Al Arabi — Web Developer</div>
+        </div>
+      </div>
+
+      <nav class="hidden md:flex gap-6 items-center text-gray-700">
+        <a href="#about" class="hover:text-pink-600">About</a>
+        <a href="#services" class="hover:text-pink-600">Services</a>
+        <a href="#projects" class="hover:text-pink-600">Projects</a>
+        <a href="#contact" class="hover:text-pink-600">Contact</a>
+      </nav>
+
+      <button id="menuBtn" class="md:hidden p-2 rounded hover:bg-gray-100">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 text-gray-700" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- mobile menu -->
+    <div id="mobileMenu" class="hidden md:hidden border-t">
+      <div class="flex flex-col px-4 py-3 gap-3">
+        <a href="#about" class="hover:text-pink-600">About</a>
+        <a href="#services" class="hover:text-pink-600">Services</a>
+        <a href="#projects" class="hover:text-pink-600">Projects</a>
+        <a href="#contact" class="hover:text-pink-600">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-24">
+
+    <!-- HERO -->
+    <section class="min-h-[72vh] flex flex-col items-center justify-center text-center px-6 bg-gradient-to-b from-pink-50 to-white">
+      <img src="C:\Users\USER\Downloads\arabi15.jpg" alt="Arabi Profile" class="w-40 h-40 rounded-full shadow-xl mb-6 object-cover">
+      <h1 class="text-4xl md:text-5xl font-extrabold text-pink-600">Arabi Web Studio</h1>
+      <p class="mt-4 text-gray-700 max-w-2xl leading-relaxed">
+        I create professional, responsive, and modern websites for businesses and personal brands.
+        Full website development — landing pages, multi-page business sites, portfolio pages and e-commerce solutions.
+      </p>
+      <div class="mt-8 flex gap-4">
+        <a href="#projects" class="px-6 py-3 bg-pink-600 text-white rounded-full shadow hover:bg-pink-700 transition">View Projects</a>
+        <a href="#contact" class="px-6 py-3 border border-pink-200 text-pink-600 rounded-full hover:bg-pink-50 transition">Contact Me</a>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-16 px-6 max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold text-pink-600 text-center mb-6">About Me</h2>
+      <p class="text-center text-gray-700 max-w-3xl mx-auto leading-relaxed">
+        I am Arabi — a passionate web developer focused on creating clean, fast and responsive websites.
+        I specialize in full website development: landing pages, business websites, portfolio sites, student portals, and e-commerce solutions.
+        I use HTML, CSS, Tailwind CSS and JavaScript to build pixel-perfect front-ends and deliver a smooth user experience.
+      </p>
+
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-5 bg-white rounded-2xl shadow">
+          <h3 class="font-semibold text-pink-600">Experience</h3>
+          <p class="text-gray-600 mt-2">1 year of hands-on web development and real project deliveries.</p>
+        </div>
+        <div class="p-5 bg-white rounded-2xl shadow">
+          <h3 class="font-semibold text-pink-600">Education</h3>
+          <p class="text-gray-600 mt-2">Bachelor of Applied Science in Computer Science — AIUB (2024 - 2027 expected)</p>
+        </div>
+        <div class="p-5 bg-white rounded-2xl shadow">
+          <h3 class="font-semibold text-pink-600">Languages</h3>
+          <p class="text-gray-600 mt-2">Bengali (Native), English (Fluent)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-16 bg-pink-50 px-6">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-pink-600 text-center mb-10">Services</h2>
+
+        <div class="grid gap-8 grid-cols-1 md:grid-cols-3">
+          <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-semibold text-pink-600 mb-2">Web Development</h3>
+            <p class="text-gray-600">Full website development with responsive, accessible and fast front-end code.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-semibold text-pink-600 mb-2">Landing Page</h3>
+            <p class="text-gray-600">High-converting landing pages tailored to campaigns and product launches.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-semibold text-pink-600 mb-2">Business Website</h3>
+            <p class="text-gray-600">Multi-page business websites with contact forms and service presentation.</p>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-semibold text-pink-600 mb-2">Portfolio Website</h3>
+            <p class="text-gray-600">Showcase your work with a beautiful portfolio and project pages.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-semibold text-pink-600 mb-2">App Development</h3>
+            <p class="text-gray-600">Front-end for Android apps, APK preparation and basic integration guidance.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-semibold text-pink-600 mb-2">E-commerce Website</h3>
+            <p class="text-gray-600">Product listing pages, cart simulation and responsive product templates.</p>
+          </div>
+
+          <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-semibold text-pink-600 mb-2">Blog Website</h3>
+            <p class="text-gray-600">Clean article layouts, sidebar widgets and reading-friendly styles.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl shadow hover:shadow-lg transition">
+            <h3 class="text-xl font-semibold text-pink-600 mb-2">Varsity Student Portal</h3>
+            <p class="text-gray-600">Student dashboards, course listings and simple admin pages.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="py-16 px-6 max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold text-pink-600 text-center mb-6">Skills</h2>
+      <div class="flex flex-wrap justify-center gap-3">
+        <span class="px-4 py-2 bg-pink-50 text-pink-600 rounded-full">HTML</span>
+        <span class="px-4 py-2 bg-pink-50 text-pink-600 rounded-full">CSS</span>
+        <span class="px-4 py-2 bg-pink-50 text-pink-600 rounded-full">Tailwind CSS</span>
+        <span class="px-4 py-2 bg-pink-50 text-pink-600 rounded-full">JavaScript</span>
+        <span class="px-4 py-2 bg-pink-50 text-pink-600 rounded-full">Responsive Design</span>
+        <span class="px-4 py-2 bg-pink-50 text-pink-600 rounded-full">Canva Design</span>
+        <span class="px-4 py-2 bg-pink-50 text-pink-600 rounded-full">UI/UX</span>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="py-16 px-6 bg-white">
+      <div class="max-w-6xl mx-auto">
+        <h2 class="text-3xl font-bold text-pink-600 text-center mb-10">Upcoming Projects</h2>
+
+        <div class="grid gap-8 md:grid-cols-3">
+          <!-- Project 1 -->
+          <article class="bg-white rounded-2xl shadow overflow-hidden hover:scale-[1.01] transition">
+            <img src="C:\Users\USER\Downloads\ai.jpg" alt="GlowSense AI" class="w-full h-44 object-cover">
+            <div class="p-5">
+              <h3 class="text-lg font-semibold text-pink-600 mb-1">GlowSense AI</h3>
+              <p class="text-gray-600 mb-3">Skin analysis & care recommendation app — front-end & landing page in progress.</p>
+              <div class="flex gap-2">
+                <a href="#" class="px-3 py-2 bg-pink-50 text-pink-600 rounded">Live demo</a>
+                <a href="#" class="px-3 py-2 border border-pink-200 text-pink-600 rounded">More info</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="bg-white rounded-2xl shadow overflow-hidden hover:scale-[1.01] transition">
+            <img src="C:\Users\USER\Downloads\sm.jpg" alt="Smart Shopper AI" class="w-full h-44 object-cover">
+            <div class="p-5">
+              <h3 class="text-lg font-semibold text-pink-600 mb-1">Smart Shopper AI</h3>
+              <p class="text-gray-600 mb-3">Smart shopping assistant with price comparison features (UI & landing page ready).</p>
+              <div class="flex gap-2">
+                <a href="#" class="px-3 py-2 bg-pink-50 text-pink-600 rounded">Live demo</a>
+                <a href="#" class="px-3 py-2 border border-pink-200 text-pink-600 rounded">More info</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="bg-white rounded-2xl shadow overflow-hidden hover:scale-[1.01] transition">
+            <img src="C:\Users\USER\Downloads\safe.jpg" alt="Safewalk AI" class="w-full h-44 object-cover">
+            <div class="p-5">
+              <h3 class="text-lg font-semibold text-pink-600 mb-1">Safewalk AI</h3>
+              <p class="text-gray-600 mb-3">Personal safety & route tracking app — front-end and prototype stage.</p>
+              <div class="flex gap-2">
+                <a href="#" class="px-3 py-2 bg-pink-50 text-pink-600 rounded">Live demo</a>
+                <a href="#" class="px-3 py-2 border border-pink-200 text-pink-600 rounded">More info</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="py-16 px-6 bg-pink-50">
+      <div class="max-w-2xl mx-auto text-center">
+        <h2 class="text-3xl font-bold text-pink-600 mb-4">Contact Me</h2>
+        <p class="text-gray-700 mb-6">Interested in working together? Send me a message and I will reply quickly.</p>
+
+        <!-- Replace YOUR_FORMSPREE_URL with your Formspree action URL like: https://formspree.io/f/xyzabcd -->
+        <form id="contactForm" action="YOUR_FORMSPREE_URL" method="POST" class="bg-white p-8 rounded-2xl shadow space-y-4">
+          <div>
+            <label class="block text-left font-semibold text-gray-700 mb-1">Your Name</label>
+            <input type="text" name="name" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-pink-300 focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-left font-semibold text-gray-700 mb-1">Your Email</label>
+            <input type="email" name="email" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-pink-300 focus:outline-none">
+          </div>
+          <div>
+            <label class="block text-left font-semibold text-gray-700 mb-1">Message</label>
+            <textarea name="message" rows="5" required class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:ring-2 focus:ring-pink-300 focus:outline-none"></textarea>
+          </div>
+
+          <button type="submit" class="w-full bg-pink-600 text-white py-3 rounded-lg font-semibold hover:bg-pink-700 transition">Send Message</button>
+
+          <p id="formStatus" class="text-center text-green-600 font-medium hidden mt-2">Message sent successfully — I will reply soon. 💗</p>
+        </form>
+
+        <p class="mt-6 text-sm text-gray-600">Or email me directly at <a href="mailto:arabinuzum@gmail.com" class="text-pink-600">arabinuzum@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="py-6 text-center text-gray-600 bg-white border-t">
+    © 2025 Arabi Web Studio • Built with ❤️ by Nuzum Al Arabi
+  </footer>
+
+  <!-- SCRIPTS -->
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn?.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Smooth scroll
+    document.querySelectorAll('a[href^="#"]').forEach(a => {
+      a.addEventListener('click', function(e){
+        const href = this.getAttribute('href');
+        if(!href || href === '#') return;
+        e.preventDefault();
+        const el = document.querySelector(href);
+        if(el) el.scrollIntoView({behavior:'smooth', block:'start'});
+        if(window.innerWidth < 768) mobileMenu.classList.add('hidden');
+      });
+    });
+
+    // Contact form submit with Formspree (AJAX)
+    const form = document.getElementById('contactForm');
+    const statusMsg = document.getElementById('formStatus');
+
+    form.addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const action = form.action;
+      if(!action || action.includes('YOUR_FORMSPREE_URL')) {
+        alert('Please replace YOUR_FORMSPREE_URL in the form action with your Formspree URL. See instructions in the code.');
+        return;
+      }
+
+      const data = new FormData(form);
+      const res = await fetch(action, {
+        method: 'POST',
+        body: data,
+        headers: { 'Accept': 'application/json' }
+      });
+
+      if (res.ok) {
+        statusMsg.classList.remove('hidden');
+        form.reset();
+        setTimeout(() => statusMsg.classList.add('hidden'), 6000);
+      } else {
+        alert('Something went wrong. Please try again later.');
+      }
+    });
+  </script>
+
+</body>
+</html>
